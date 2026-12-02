@@ -31,7 +31,7 @@ author:
   employer         : "University of London"
   uri              : # URL
   email            : "trg6@student.london.ac.uk"
-  cv               : "/files/TGregoryCV-2.pdf"  # sidebar link; use a full https:// URL for an external PDF
+  cv               : "/files/TGregoryCV.pdf"  # sidebar link; use a full https:// URL for an external PDF
 
   # Academic websites
   academia         : # URL
